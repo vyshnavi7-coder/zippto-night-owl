@@ -1,0 +1,9 @@
+# Raw dataset and local build artifacts (keep clean parquet & summaries tracked!)
+data/raw/*.csv
+data/raw/*.json
+data/zippto.duckdb
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env

@@ -1,0 +1,6 @@
+step,rows,removed,reason
+1. Raw orders.csv,340249,0,"All ingested records (16 weeks: Aug 3 – Nov 22, 2026)"
+2. Deduplicated on order_id,336547,3702,"Removed duplicate order_id rows (1,133 exact; 2,569 cross-system/city variants)"
+3. Excluded QA / test orders,335647,900,"Removed is_test=TRUE / C_TEST_QA / T* (917 raw, 17 already deduped)"
+4. Separated refund rows,325642,10005,"Joined status=REFUNDED (-R suffix, neg GMV, +6h timestamp) to original order"
+5. Delivered orders only,316981,8661,"Excluded status=CANCELLED (8,793 raw; 102 deduped; 30 test)"

@@ -1,0 +1,9 @@
+city,experiment_group,assigned_users,night_orders,orders_per_user,conversion_pct,total_night_cm,cm_per_user
+Bengaluru,control,7119,4731.0,0.6646,21.65,50075.73,7.03
+Bengaluru,free_delivery,7255,5339.0,0.7359,21.34,-67891.46,-9.36
+Gurugram,control,3798,2385.0,0.628,20.54,-88579.72,-23.32
+Gurugram,free_delivery,3729,2854.0,0.7654,21.53,-176800.23,-47.41
+Hyderabad,control,3731,2406.0,0.6449,21.09,-92000.49,-24.66
+Hyderabad,free_delivery,3727,2655.0,0.7124,20.74,-171895.69,-46.12
+Mumbai,control,6254,4067.0,0.6503,21.07,17512.99,2.8
+Mumbai,free_delivery,6387,4906.0,0.7681,22.2,-101934.57,-15.96
